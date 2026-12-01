@@ -40,7 +40,7 @@ jobs:
         run: echo "semantic_version=$(hatch version)" >> $GITHUB_ENV
 
       - name: Extract release version notes
-        uses: nasa/harmony-cicd-tools/actions/release-notes-extractor@1.0.0
+        uses: nasa/harmony-cicd-tools/actions/release-notes-extractor@v1
         with:
           changelog: CHANGELOG.md
 
